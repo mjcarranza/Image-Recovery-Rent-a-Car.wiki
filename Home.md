@@ -1,2 +1,7 @@
 Welcome to the Image-Recovery-Rent-a-Car wiki!
-En esta página se encuentran las diferentes secciones que corresponden a la documentación externa del proyecto CrazyBreakout. Para ver el código o clonar el repositorio puede ir a la sección principal en este [enlace](https://github.com/mjcarranza/Image-Recovery-Rent-a-Car).
+
+This page shows the different sections of the documentation for the second Algorithms and Data Structures 2 proyect. As this proyect is a two in one, each part of thi wiki is divided in two whith the first part for the Image **Recovery Proyect** and the second part for the **Rent a car Proyect**. You can see the source code in this [link](https://github.com/mjcarranza/Image-Recovery-Rent-a-Car).
+
+_Documentation sections:_
+
+
