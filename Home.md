@@ -11,3 +11,5 @@ _Documentation sections:_
 [Developed Algorithms Description](https://github.com/mjcarranza/Image-Recovery-Rent-a-Car/wiki/Developed-Algorithms-Description)
 
 [Issues Found as Bugs](https://github.com/mjcarranza/Image-Recovery-Rent-a-Car/wiki/Issues-Found-as-Bugs)
+
+[Problems` Description](https://github.com/mjcarranza/Image-Recovery-Rent-a-Car/wiki/Problem%60s-Description)
