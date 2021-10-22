@@ -1,0 +1,2 @@
+Welcome to the Image-Recovery-Rent-a-Car wiki!
+En esta página se encuentran las diferentes secciones que corresponden a la documentación externa del proyecto CrazyBreakout. Para ver el código o clonar el repositorio puede ir a la sección principal en este enlace.
