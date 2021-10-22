@@ -6,7 +6,7 @@ _Documentation sections:_
 
 [Class Diagrams](https://github.com/mjcarranza/Image-Recovery-Rent-a-Car/wiki/Class-Diagrams)
 
-[Developed Algorithms Description](https://github.com/mjcarranza/Image-Recovery-Rent-a-Car/wiki/Data-Structures%60-Description)
+[Data Structures` Description](https://github.com/mjcarranza/Image-Recovery-Rent-a-Car/wiki/Data-Structures%60-Description)
 
-
+[Developed Algorithms Description](https://github.com/mjcarranza/Image-Recovery-Rent-a-Car/wiki/Developed-Algorithms-Description)
 
