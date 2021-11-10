@@ -1,3 +1,5 @@
 ## For the Image Recovery Proyect:
 
 A genetic algorithm was designed for which two-dimensional arrays were implemented to record each pixel values of the erased section. From the analysis of the deleted section, the algorithm is executed and an initial population is generated with random values. From that initial population, the value of the fitness function is calculated, which for an optimal solution must be equal to zero. If it is true that the fitness of each solution is zero, the final solution is shown, otherwise, the algorithm tries to improve the solution from the combination of the best solutions. Once this is done, by means of probability it is chosen if the individual's genes mutate and the investment proceeds in the same way. Finally, it is evaluated if the new individual is fit to occupy a place within the solution; for this, its fitness is calculated and the solutions of the population are compared and in case the new individual has a better fitness, is exchanged for the worst.
+
+## For the Rent a Car Proyect:
