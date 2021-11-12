@@ -11,7 +11,8 @@ for (int i=0; i<h; i++){
 }
 ```
 ### For the Rent a Car Proyect:
-Para este proyecto fue utilizada la clase grafo, la cual posee las funciones de crear los "nodos", así como el método createEdges() el cual se encarga de la creación de las aristas (clase edges), las cuales cuentan un peso generado de forma aleatoria, que conectaran a dichos nodos; todo esto es realizado por medio de una lista de nodos. 
+Para este proyecto fue utilizada la clase grafo, la cual posee las funciones de crear los "nodos", así como el método createEdges() el cual se encarga de la creación de las aristas (clase edges), las cuales cuentan un peso generado de forma aleatoria, que conectaran a dichos nodos; todo esto es realizado por medio de una lista de nodos.
+``` 
 La creación de la matriz se presenta a continuación:
 ```cpp
 void graph::createEdgesAndMatriz(int n){
@@ -36,3 +37,27 @@ void graph::createEdgesAndMatriz(int n){
             edges.push_back(edge (node+r1,  node+r2  , v));
         }
     }
+```
+A continuación se muestra el código que verifica los valores de las aristas:
+```cpp
+void MainWindow::BestPath_aux(vector<char> *Bestpath,int *Best,vector<char> *path,int *Temp,char source,char target){
+    vector<int> lista =  (*Grafo).getRelationof(source); // relaciones, exceo node
+    (*path).push_back(source);
+    char node;
+
+    for(int i = 0; i < lista.size() ; i++){
+        node = (*Grafo).getnodePos(i);
+        if(lista[i]>0){
+            if (is_not_on_path(node,path)){
+                updateTemp(lista[i],Temp);
+                if (node == target ){
+                (*path).push_back(target);
+                 updateMin(Bestpath,Best,path,Temp);
+                }
+                else{
+                    BestPath_aux(Bestpath,Best,path,Temp,node,target);
+                }
+            }
+        }
+    }(*path).pop_back();
+}
