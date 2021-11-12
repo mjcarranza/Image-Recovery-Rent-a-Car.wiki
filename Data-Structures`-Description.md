@@ -61,3 +61,4 @@ void MainWindow::BestPath_aux(vector<char> *Bestpath,int *Best,vector<char> *pat
         }
     }(*path).pop_back();
 }
+```
