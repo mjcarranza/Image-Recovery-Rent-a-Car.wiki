@@ -12,3 +12,29 @@ for (int i=0; i<h; i++){
 ```
 ### For the Rent a Car Proyect:
 Para este proyecto fue utilizada la clase grafo, la cual posee las funciones de crear los "nodos", así como el método createEdges() el cual se encarga de la creación de las aristas (clase edges), las cuales cuentan un peso generado de forma aleatoria, que conectaran a dichos nodos; todo esto es realizado por medio de una lista de nodos. 
+La creación de la matriz se presenta a continuación:
+void graph::createEdgesAndMatriz(int n){
+
+
+    this->Matriz  = vector<vector<int>>( n , vector<int> (n, 0));
+    char node = 'a';
+    int r1;
+    int r2;
+    int v;
+    srand (time(NULL));
+    for(int i = 0; i<(3*n+3) ; i++){
+
+        r1 = (rand() % ( n ));
+        r2 = (rand() % ( n ));
+        v = (rand()%(9)) +1 ;
+        if(relationNotExist( r1,  r2 )){
+            cout<<r1;
+            cout<<r2;
+            cout<<v;
+            cout<<endl;
+            Matriz[r1][r2] = v;
+            Matriz[r2][r1] = v;
+            edges.push_back(edge (node+r1,  node+r2  , v));
+
+        }
+    }
