@@ -11,4 +11,4 @@ for (int i=0; i<h; i++){
 }
 ```
 ### For the Rent a Car Proyect:
-Para este proyecto fue utilizada la clase grafo, la cual posee las funciones de crear los "nodos", así como el método createEdges() el cual se encarga de la creación de las aristas (clase edges), las cuales cuentan un peso generado de forma aleatoria, que conectaran a dichos nodos; todo esto es realizado por medio de una lista de nodos.
+Para este proyecto fue utilizada la clase grafo, la cual posee las funciones de crear los "nodos", así como el método createEdges() el cual se encarga de la creación de las aristas (clase edges), las cuales cuentan un peso generado de forma aleatoria, que conectaran a dichos nodos; todo esto es realizado por medio de una lista de nodos. 
