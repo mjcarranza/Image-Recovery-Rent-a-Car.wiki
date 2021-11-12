@@ -37,7 +37,7 @@ void graph::createEdgesAndMatriz(int n){
             edges.push_back(edge (node+r1,  node+r2  , v));
         }
     }
-```
+
 A continuación se muestra el código que verifica los valores de las aristas:
 ```cpp
 void MainWindow::BestPath_aux(vector<char> *Bestpath,int *Best,vector<char> *path,int *Temp,char source,char target){
